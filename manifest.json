@@ -1,0 +1,45 @@
+{
+ "id": "community.nuvio.weekly.personal",
+ "version": "1.0.0",
+ "name": "Nuvio Weekly (personal)",
+ "description": "Validated weekly HD releases, trending and upcoming. Refreshed daily.",
+ "resources": [
+  "catalog"
+ ],
+ "types": [
+  "movie"
+ ],
+ "idPrefixes": [
+  "tt"
+ ],
+ "catalogs": [
+  {
+   "type": "movie",
+   "id": "nw-en-hd",
+   "name": "New This Week — English (HD)"
+  },
+  {
+   "type": "movie",
+   "id": "nw-in-hd",
+   "name": "New This Week — Indian (HD)"
+  },
+  {
+   "type": "movie",
+   "id": "trend-en",
+   "name": "Trending English"
+  },
+  {
+   "type": "movie",
+   "id": "trend-in",
+   "name": "Trending Indian"
+  },
+  {
+   "type": "movie",
+   "id": "upcoming",
+   "name": "Upcoming"
+  }
+ ],
+ "behaviorHints": {
+  "configurable": false
+ }
+}
