@@ -7,7 +7,8 @@
   "catalog"
  ],
  "types": [
-  "movie"
+  "movie",
+  "series"
  ],
  "idPrefixes": [
   "tt"
@@ -37,6 +38,31 @@
    "type": "movie",
    "id": "upcoming",
    "name": "Upcoming"
+  },
+  {
+   "type": "series",
+   "id": "indian-tv",
+   "name": "Indian TV Shows",
+   "extra": [
+    {
+     "name": "genre",
+     "isRequired": false,
+     "options": [
+      "IMDb 8 and up",
+      "IMDb 7 and up",
+      "Telugu",
+      "Telugu IMDb 7 and up",
+      "Tamil",
+      "Tamil IMDb 7 and up",
+      "Hindi",
+      "Hindi IMDb 7 and up",
+      "Malayalam",
+      "Malayalam IMDb 7 and up",
+      "Kannada",
+      "Kannada IMDb 7 and up"
+     ]
+    }
+   ]
   }
  ],
  "behaviorHints": {
